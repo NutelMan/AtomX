@@ -1,0 +1,80 @@
+AtomX License
+Copyright © 2026 K7_. All rights reserved.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Distribution
+You may download AtomX from any source.
+Reuploading, sharing, or hosting the mod elsewhere is allowed.
+No permission needed.
+2. Modifications
+You may modify the code for yourself, your server, or your friends.
+You may NOT release a modified public version as a separate mod.
+Private forks are fine. Public forks are not.
+3. Modpacks
+You may include AtomX in any modpack, private or public.
+No direct download link or permission required.
+You do not need to ask.
+4. Commercial use
+You may NOT sell the mod, sell access to it, or bundle it in any paid product.
+AtomX is and will always be free.
+5. No liability
+This mod is provided "as is", with no guarantees.
+If it breaks your world or reactor — that's the fun.
+
+
+
+
+
+
+You may download AtomX from any source. Reuploading, sharing, hosting elsewhere is allowed.
+(We are not responsible for the mod if obtained from unofficial sources.)
+
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+1. Распространение
+Скачивать AtomX можно откуда угодно.
+Перезаливать, делиться, хостить на любых сайтах — можно.
+Спрашивать разрешения не нужно.
+2. Изменения
+Можно менять код для себя, для сервера, для друзей.
+Нельзя выпускать публичную изменённую версию как отдельный мод.
+Приватные форки — да. Публичные форки — нет.
+3. Модпаки
+Мод можно добавлять в любые модпаки, приватные или публичные.
+Никаких ссылок-зависимостей, никаких разрешений.
+Просто бери и ставь.
+4. Коммерция
+Нельзя продавать мод, доступ к нему или включать в платные продукты.
+AtomX был и остаётся бесплатным.
+5. Ответственность
+Мод предоставляется «как есть», без гарантий.
+Если он сломает твой мир или реактор — в этом и есть веселье.
+
+
+
+
+
+
+«Скачивать AtomX можно откуда угодно. Перезаливать, делиться, размещать на других ресурсах — разрешено.
+(Мы не несём ответственность за действия мода скаченного с НЕ официальных источников .)»
